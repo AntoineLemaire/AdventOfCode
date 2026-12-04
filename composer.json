@@ -12,8 +12,5 @@
         "type": "git",
         "url": "https://github.com/AntoineLemaire/advent-of-code"
       }
-    ],
-    "config": {
-      "bin-dir": "bin"
-    }
+    ]
 }
